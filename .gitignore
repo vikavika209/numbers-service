@@ -1,0 +1,71 @@
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+*.iws
+out/
+.idea_modules/
+*.ipr
+
+# =========================
+# Maven / Build
+# =========================
+target/
+build/
+!.mvn/wrapper/maven-wrapper.jar
+
+# =========================
+# Logs / Temp
+# =========================
+*.log
+logs/
+*.tmp
+*.temp
+*.swp
+*.bak
+*.old
+*.orig
+
+# =========================
+# System files
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# =========================
+# Docker / Compose
+# =========================
+/docker-compose.override.yml
+/.env
+*.pid
+
+# =========================
+# IntelliJ run configs
+# =========================
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/dictionaries
+.idea/**/shelf/
+.idea/**/libraries/
+.idea/**/httpRequests/
+.idea/
+
+# =========================
+# Test outputs
+# =========================
+test-output/
+surefire-reports/
+jacoco.exec
+
+# =========================
+# OS-specific
+# =========================
+*.class
+*.war
+*.ear
+*.jar
+*.db
+*.sqlite
